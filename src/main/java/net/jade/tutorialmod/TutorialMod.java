@@ -1,7 +1,7 @@
 package net.jade.tutorialmod;
 
 import net.fabricmc.api.ModInitializer;
-
+import net.jade.tutorialmod.item.ModItems;
 import net.minecraft.util.Identifier;
 
 import org.slf4j.Logger;
@@ -13,7 +13,7 @@ public class TutorialMod implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
-
+		ModItems.registerModItems();
 	}
 
 	public static Identifier id(String path) {
